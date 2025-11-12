@@ -1,0 +1,61 @@
+{
+  "heroes": [
+    {
+      "id": "1",
+      "name": "Первый герой",
+      "description": "Первый герой в рейтинге!",
+      "element": "fire"
+    },
+    {
+      "id": "2",
+      "name": "Неизвестный герой",
+      "description": "Скрывающийся в тени",
+      "element": "wind"
+    },
+    {
+      "id": "3",
+      "name": "Морской герой",
+      "description": "Как аквамен, но не из DC",
+      "element": "water"
+    },
+    {
+      "id": "f4dcd008-ceb5-4597-ad22-116685b1743b",
+      "name": "Земля Земля",
+      "description": "Земля",
+      "element": "earth"
+    },
+    {
+      "id": "0fb87d58-fbaa-4833-8789-339152ae6280",
+      "name": "Олег",
+      "description": "Я",
+      "element": "fire"
+    }
+  ],
+  "filters": [
+    {
+      "name": "all",
+      "label": "Все",
+      "clazz": "btn-outline-dark"
+    },
+    {
+      "name": "fire",
+      "label": "Огонь",
+      "clazz": "btn-danger"
+    },
+    {
+      "name": "water",
+      "label": "Вода",
+      "clazz": "btn-primary"
+    },
+    {
+      "name": "wind",
+      "label": "Ветер",
+      "clazz": "btn-success"
+    },
+    {
+      "name": "earth",
+      "label": "Земля",
+      "clazz": "btn-secondary"
+    }
+  ]
+}
